@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,012 · **Forks**: 1,468 · **Open issues**: 905 · **Contributors**: 112
+- **Stars**: 11,017 · **Forks**: 1,468 · **Open issues**: 906 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 162 · **Merged PRs**: 936 · **Open PRs**: 42 · **Closed issues**: 841 · **Open issues**: 64 · **Commits**: 3467
+- **Releases**: 162 · **Merged PRs**: 936 · **Open PRs**: 43 · **Closed issues**: 841 · **Open issues**: 65 · **Commits**: 3467
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 25 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 1 | 38 | 0 | 5 | 7 |
-| 90d | 2026-08-31 | 0 | 10 | 39 | 7 | 7 | 28 |
-| last180d | 2026-06-02 | 1 | 32 | 40 | 9 | 10 | 115 |
-| 360d | 2025-12-04 | 2 | 91 | 40 | 18 | 11 | 277 |
-| last720d | 2024-12-09 | 9 | 242 | 40 | 60 | 32 | 687 |
+| 30d | 2026-10-31 | 0 | 0 | 24 | 0 | 2 | 0 |
+| last60d | 2026-10-01 | 0 | 1 | 39 | 0 | 6 | 7 |
+| 90d | 2026-09-01 | 0 | 10 | 40 | 7 | 8 | 28 |
+| last180d | 2026-06-03 | 1 | 32 | 41 | 9 | 10 | 115 |
+| 360d | 2025-12-05 | 2 | 91 | 41 | 18 | 12 | 277 |
+| last720d | 2024-12-10 | 9 | 241 | 41 | 59 | 33 | 684 |
 
 ## Release assets
 
@@ -122,6 +122,19 @@ Lowest-scoring checks:
 | [shadowsocks-v1.25.0.x86_64-unknown-netbsd.tar.xz](https://github.com/shadowsocks/shadowsocks-rust/releases/download/v1.25.0/shadowsocks-v1.25.0.x86_64-unknown-netbsd.tar.xz) | 12.7 MiB | `other` |
 | [shadowsocks-v1.25.0.x86_64-unknown-netbsd.tar.xz.sha256](https://github.com/shadowsocks/shadowsocks-rust/releases/download/v1.25.0/shadowsocks-v1.25.0.x86_64-unknown-netbsd.tar.xz.sha256) | 115 B | `other` |
 
+## Distribution status
+
+Reported by **73** distros on [repology.org](https://repology.org/project/shadowsocks-rust). **21** are ✅ on the latest upstream release, **49** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.25.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `1.25.0` | ✅ latest |
+| Void | `1.24.0` | ⚠️ outdated |
+| Alpine edge | `1.25.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.25.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for shadowsocks-rust lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `shadowsocks-rust` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -131,4 +144,4 @@ Install metadata for shadowsocks-rust lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:34:58Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:58:09Z._
