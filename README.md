@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,078 · **Forks**: 1,470 · **Open issues**: 909 · **Contributors**: 112
+- **Stars**: 11,081 · **Forks**: 1,471 · **Open issues**: 909 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 162 · **Merged PRs**: 974 · **Open PRs**: 29 · **Closed issues**: 842 · **Open issues**: 67 · **Commits**: 3503
+- **Releases**: 162 · **Merged PRs**: 974 · **Open PRs**: 30 · **Closed issues**: 842 · **Open issues**: 67 · **Commits**: 3503
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 7 | 19 | 0 | 4 | 18 |
-| last60d | 2026-10-28 | 0 | 28 | 22 | 0 | 5 | 33 |
-| 90d | 2026-09-28 | 0 | 40 | 26 | 0 | 9 | 51 |
-| last180d | 2026-06-30 | 1 | 63 | 27 | 8 | 12 | 138 |
-| 360d | 2026-01-01 | 1 | 126 | 27 | 17 | 14 | 293 |
-| last720d | 2025-01-06 | 8 | 259 | 27 | 58 | 35 | 697 |
+| 30d | 2026-11-28 | 0 | 7 | 20 | 0 | 4 | 16 |
+| last60d | 2026-10-29 | 0 | 28 | 23 | 0 | 5 | 30 |
+| 90d | 2026-09-29 | 0 | 39 | 27 | 0 | 9 | 43 |
+| last180d | 2026-07-01 | 1 | 63 | 28 | 8 | 12 | 125 |
+| 360d | 2026-01-02 | 1 | 126 | 28 | 17 | 14 | 284 |
+| last720d | 2025-01-07 | 8 | 258 | 28 | 58 | 34 | 696 |
 
 ## Release assets
 
@@ -131,4 +131,4 @@ Install metadata for shadowsocks-rust lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:22:19Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:17:57Z._
